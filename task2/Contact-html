@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Spice Haven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topnav" id="myTopnav">
+
+    <div class="nav-top-row">
+      <div class="logo">SPICE HAVEN</div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">&#9776;</button>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="menu.html">MENU</a>
+      <a href="about.html" class="active">About</a>
+      <a href="about.html#contact"class="active">Contact</a>
+      <a href="book-a-table.html">BOOK A TABLE</a>
+    </div>
+
+    <section class="contact-box" id="contact">
+  <h2>CONTACT</h2>
+
+  <div>
+    <p>500 Terry Francine St.<br>San Francisco CA 94158</p>
+    <p>T: 123-456-7890</p>
+    <a href="#">INSTAGRAM</a>
+    <a href="#">FACEBOOK</a>
+  </div>
+
+  <div>
+    <p>MON - FRI: 12PM - 10:30PM<br>SAT - SUN: 11AM - 11PM</p>
+    <p>hello@spicehaven.com</p>
+    <a href="book-a-table.html">BOOK A TABLE</a>
+  </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-logo">
+      <svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 180 97" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path fill="#000" d="M92 75c0-12.15 9.85-22 22-22h22v22c0 12.15-9.85 22-22 22H92V75Z"/>
+        <path fill="#000" d="M136 31c0-12.15 9.85-22 22-22h22v22c0 12.15-9.85 22-22 22h-22V31Z"/>
+        <path fill="#000" d="M88 75c0-12.15-9.85-22-22-22H44v22c0 12.15 9.85 22 22 22h22V75Z"/>
+        <path fill="#000" d="M44 31c0-12.15-9.85-22-22-22H0v22c0 12.15 9.85 22 22 22h22V31Z"/>
+        <path fill="#000" d="M74.556 46.67c-8.591-8.592-8.591-22.522 0-31.113L90.113 0l15.556 15.556c8.592 8.591 8.592 22.521 0 31.113L90.113 62.226 74.556 46.67Z"/>
+      </svg>
+    </div>
+    <div class="footer-box">
+      <div class="footer-box1">
+        <p>INDIAN RESTAURANT<br>&amp; CAFFE</p>
+        <b>SPICE HAVEN</b>
+      </div>
+      <div class="footer-box2">
+        A: 500 Terry Francine St.<br>
+        San Francisco CA 94158<br>
+        T: 123-456-7890<br>
+        E: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2149444d4d4e615251484244494057444f0f424e4c">[email&#160;protected]</a><br><br>
+        Mon–Sun: 12:00 PM – 10:30 PM
+      </div>
+
+<script src="main.js"></script>
+
+
+  </nav>
+    
+</body>
+</html>
